@@ -1,0 +1,39 @@
+/* The original Figma font families. Internet access is needed for Google Fonts. */
+@import url('https://fonts.googleapis.com/css2?family=Sigmar+One&family=Titan+One&family=Ultra&family=Walter+Turncoat&family=Wendy+One&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Vend+Sans:wght@400&display=swap');
+
+:root {
+  --lavender: #c6b4f5;
+  --yellow: #eff480;
+  --pink: #f5a9d0;
+  --purple: #c651f7;
+  --orange: #ee971d;
+  --ink: #362b23;
+  --dark: #45372d;
+  --cream: #fceffe;
+  --heading: 'Titan One', 'Arial Black', 'DejaVu Sans', sans-serif;
+  --handwritten: 'Walter Turncoat', 'Comic Sans MS', cursive, sans-serif;
+  --button-font: 'Ultra', Georgia, serif;
+  --page-gutter: clamp(20px, 4.45vw, 64px);
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--lavender);
+  font-family: var(--handwritten);
+  min-width: 0;
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3, p { margin: 0; }
+a { color: inherit; text-decoration: none; }
+button { font: inherit; cursor: pointer; }
+img { display: block; max-width: 100%; height: auto; }
+a:focus-visible, button:focus-visible { outline: 3px solid currentColor; outline-offset: 5px; }
+[hidden] { display: none !important; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition: none !important; }
+}

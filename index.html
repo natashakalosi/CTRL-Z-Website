@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CTRL+Z — Independent Creative Studio</title>
+  <meta name="description" content="CTRL+Z is an independent creative studio creating bold brands, digital experiences and visuals.">
+  <link rel="stylesheet" href="global.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+  <header class="site-header container">
+    <nav class="navbar" aria-label="Main navigation">
+      <a class="logo" href="#top">CTRL+Z</a>
+      <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="#top">Home</a>
+        <a href="#work">Work</a>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a class="button nav-contact" href="#contact">Let's talk</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">INDEPENDENT CREATIVE STUDIO</p>
+        <h1 id="hero-title">UNDO<br>THE<br>ORDINARY.</h1>
+        <p class="hero-description">We create bold brands, digital experiences and visuals that refuse to blend in.</p>
+        <a class="button" href="#work">Explore our work</a>
+      </div>
+      <img class="hero-image" src="img/hero.webp" alt="Playful illustrated flower mascot" width="1272" height="1236">
+    </section>
+
+    <section class="work section" id="work">
+      <div class="container">
+        <p class="eyebrow">01 / OUR PORTFOLIO</p>
+        <h2>SELECTED WORK.</h2>
+        <p class="section-description">A little chaos. A lot of creativity.</p>
+        <div class="project-grid">
+          <article class="project">
+            <a class="project-image-link" href="img/project-2.webp" target="_blank" rel="noopener" aria-label="View Hello, Bloom! artwork full size">
+              <img src="img/project-2.webp" alt="Hello, Bloom! branding mockups with colorful illustrated flowers" width="2048" height="1536" loading="lazy">
+            </a>
+            <div class="project-caption">
+              <div><h3>Hello, Bloom!</h3><p>Brand Identity &amp; Illustration</p></div>
+              <a class="project-arrow" href="img/project-2.webp" target="_blank" rel="noopener" aria-label="View Hello, Bloom! artwork full size">↗</a>
+            </div>
+          </article>
+          <article class="project">
+            <a class="project-image-link" href="img/project-1.webp" target="_blank" rel="noopener" aria-label="View Sugarlicious artwork full size">
+              <img src="img/project-1.webp" alt="Sugarlicious colorful candy shop campaign" width="1448" height="1086" loading="lazy">
+            </a>
+            <div class="project-caption">
+              <div><h3>Sugarlicious</h3><p>Campaign Design &amp; Art Direction</p></div>
+              <a class="project-arrow" href="img/project-1.webp" target="_blank" rel="noopener" aria-label="View Sugarlicious artwork full size">↗</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="services section" id="services">
+      <div class="container">
+        <p class="eyebrow">02 / WHAT WE DO</p>
+        <h2>WE MAKE IT LOUD.</h2>
+        <p class="section-description">GOOD DESIGN IS NEVER BORING.</p>
+        <div class="service-list">
+          <article class="service branding"><span class="service-number">01</span><h3>BRANDING</h3><p>Make your brand unforgettable.</p></article>
+          <article class="service web"><span class="service-number">02</span><h3>WEB DESIGN</h3><p>DIGITAL EXPERIENCES WITH PERSONALITY.</p></article>
+          <article class="service three-d"><span class="service-number">03</span><h3>3D DESIGN</h3><p>IDEAS BEYOND TWO DIMENSIONS.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="container about-grid">
+        <div>
+          <p class="eyebrow">03 / WHO WE ARE</p>
+          <h2>NORMAL<br>IS NOT<br>OUR THING.</h2>
+          <p class="about-description">We're an independent creative studio for brands that dare to be different. Curious minds, bold ideas and a healthy obsession with the unexpected.</p>
+        </div>
+        <img src="img/whoWeAre.webp" alt="CTRL+Z studio illustration" width="1261" height="1247" loading="lazy">
+      </div>
+    </section>
+  </main>
+
+  <footer class="contact section" id="contact">
+    <div class="container">
+      <p class="eyebrow">04 / GET IN TOUCH</p>
+      <div class="contact-content">
+        <h2>LET'S MAKE SOME<br>NOISE.</h2>
+        <p>Have something in mind? We'd love to hear it.</p>
+        <!-- Replace with a real mailto: link when the studio's email is provided. -->
+        <button class="button contact-button" type="button" aria-describedby="contact-status" id="contact-button">Let's talk <span aria-hidden="true">↗</span></button>
+        <p id="contact-status" class="contact-status" role="status" hidden></p>
+      </div>
+      <div class="footer-bar">
+        <a class="footer-logo" href="#top">CTRL+Z</a>
+        <p>© 2026 CTRL+Z Studio</p>
+        <!-- Add real social profile URLs before publishing. -->
+        <div class="footer-links"><span>Instagram</span><span aria-hidden="true">|</span><span>Behance</span><span aria-hidden="true">|</span><a href="#top">Back to top ↑</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
